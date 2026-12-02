@@ -143,7 +143,6 @@ h2 span{color:var(--blue-bright)}
 .project-card[hidden]{display:none}
 .project-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:19px}
 .project-kind{font: .62rem var(--mono);color:var(--faint);letter-spacing:.05em}
-.featured-label{font:500 .57rem var(--mono);color:var(--orange);border:1px solid rgba(255,180,84,.28);background:rgba(255,180,84,.08);padding:5px 8px;border-radius:4px;white-space:nowrap}
 .project-card h3{font-size:1.32rem;letter-spacing:-.035em;margin:0 0 11px}
 .project-card>p{font-size:.9rem;line-height:1.75;color:var(--muted);margin:0 0 18px}
 .project-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:7px}

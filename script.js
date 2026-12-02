@@ -5,7 +5,6 @@ const projects = [
     name: 'Requirements Management App',
     kind: 'Academic project · Team development',
     categories: ['software'],
-    featured: true,
     description: 'A collaborative web application for managing software requirements, Use Cases, CRC Cards and UML diagrams, developed using Scrum.',
     tech: ['Java', 'Spring Boot', 'MySQL', 'Thymeleaf', 'JUnit', 'Mockito', 'Maven'],
     repo: 'requirements-app',
@@ -19,7 +18,6 @@ const projects = [
     name: 'Product Price Data Manager',
     kind: 'Academic project · Backend',
     categories: ['software', 'data'],
-    featured: true,
     description: 'A team-developed backend for processing and analysing historical product prices, producing statistical reports and supporting automated software testing.',
     tech: ['Java', 'JUnit', 'Maven'],
     repo: 'product-price-data-manager',
@@ -33,7 +31,6 @@ const projects = [
     name: 'Complex Data Management',
     kind: 'Academic project · Databases',
     categories: ['data'],
-    featured: true,
     description: 'A team implementation of algorithms for query processing, spatial indexing and vector similarity search.',
     tech: ['Python', 'R-tree', 'kNN', 'iDistance', 'Join Algorithms'],
     repo: 'complex-data-management',
@@ -47,7 +44,6 @@ const projects = [
     name: 'Food Hazard Detection – NLP',
     kind: 'Kaggle challenge · Team project',
     categories: ['ai'],
-    featured: true,
     description: 'A team project developing and evaluating machine learning and deep learning models to classify food recall reports by hazard and product category.',
     tech: ['Python', 'scikit-learn', 'pandas', 'NumPy', 'TensorFlow', 'Keras'],
     repo: 'food-hazard-detection-nlp',
@@ -62,7 +58,7 @@ const projects = [
     categories: ['ai'],
     description: 'Java implementations of a Multilayer Perceptron and K-Means clustering, with Python data visualisation.',
     tech: ['Java', 'Python', 'MLP', 'K-Means'],
-    repo: null,
+    repo: 'computational-intelligence-projects',
     details: [
       'Multilayer Perceptron implementation.',
       'K-Means clustering and data visualisation.'
@@ -74,7 +70,7 @@ const projects = [
     categories: ['ai'],
     description: 'Java implementations of pathfinding and adversarial search algorithms.',
     tech: ['Java', 'UCS', 'A*', 'Chebyshev', 'Minimax'],
-    repo: null,
+    repo: 'artificial-intelligence-projects',
     details: [
       'Uniform-cost search and A* pathfinding.',
       'Chebyshev heuristics and Minimax adversarial search.'
@@ -86,7 +82,7 @@ const projects = [
     categories: ['software'],
     description: 'A compiler implemented in Python, featuring lexical and syntax analysis, intermediate code generation, symbol table management and RISC-V assembly generation.',
     tech: ['Python', 'Compiler Design', 'RISC-V'],
-    repo: null,
+    repo: 'case-plus-plus-compiler',
     details: [
       'Lexical and syntax analysis.',
       'Intermediate code generation and symbol table management.',
@@ -99,7 +95,7 @@ const projects = [
     categories: ['games'],
     description: 'A 3D shooting game developed in Unity and C#, featuring enemy movement, projectile mechanics, collision detection and interactive camera controls.',
     tech: ['Unity', 'C#'],
-    repo: null,
+    repo: 'unity-enemy-invasion',
     details: [
       'Enemy movement and projectile mechanics.',
       'Collision detection and interactive camera controls.'
@@ -111,7 +107,7 @@ const projects = [
     categories: ['games'],
     description: 'A 3D shooting game developed in C++ using OpenGL, with enemy movement, projectile mechanics, collision detection and texture mapping.',
     tech: ['C++', 'OpenGL'],
-    repo: null,
+    repo: 'opengl-shooter-game',
     details: [
       '3D game development using C++ and OpenGL.',
       'Enemy movement, collision detection and texture mapping.'
@@ -123,7 +119,7 @@ const projects = [
     categories: ['software', 'games'],
     description: 'Three Java console games demonstrating object-oriented programming, data structures, algorithms and game logic.',
     tech: ['Java', 'OOP', 'Data Structures', 'Algorithms'],
-    repo: null,
+    repo: 'java-console-games',
     details: [
       'Three console-based games.',
       'Object-oriented design, data structures and game logic.'
@@ -149,7 +145,6 @@ function renderProjects() {
 
     const top = createElement('div', 'project-topline');
     top.append(createElement('span', 'project-kind', `${String(index + 1).padStart(2, '0')} / ${project.kind}`));
-    if (project.featured) top.append(createElement('span', 'featured-label', 'FEATURED'));
     card.append(top);
 
     card.append(createElement('h3', '', project.name));
@@ -167,8 +162,7 @@ function renderProjects() {
     card.append(details);
 
     const link = createElement('a', 'project-link', 'View source on GitHub ↗');
-    link.href = project.repo ? `https://github.com/blioumis/${project.repo}` : 'https://github.com/blioumis?tab=repositories';
-    if (!project.repo) link.textContent = 'Browse repositories on GitHub ↗';
+    link.href = `https://github.com/blioumis/${project.repo}`;
     link.target = '_blank';
     link.rel = 'noopener noreferrer';
     card.append(link);

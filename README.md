@@ -25,6 +25,6 @@ The CV controls use an embedded PDF payload: Preview opens the PDF in a new tab,
 ## Notes
 - Contact details, education, skills, projects, seminar and language proficiency are based on the final CV supplied.
 - The current 6th-year study status is based on the user's latest confirmation.
-- The four projects with direct repository URLs in the CV link to those exact repositories. Additional projects link to the GitHub repositories overview rather than assuming unverified repository names.
+- Each of the ten project cards links directly to its corresponding GitHub repository.
 - The profile displays age only, not the full date of birth.
 - The site has no backend and does not collect visitor information.
