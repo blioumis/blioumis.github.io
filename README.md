@@ -8,19 +8,22 @@ Responsive personal portfolio built with HTML, CSS and vanilla JavaScript.
 - `script.js` — project cards, filters, navigation, theme toggle and cursor interactions
 - `CV_English.pdf` — the final CV supplied for this portfolio
 
+- `cv.html` — browser-compatible CV preview page
+- `cv-preview.png` — preview image rendered from the original PDF
+
 ## Preview locally
-For the complete local site, keep all four files in the same folder and open `index.html`.
-The separate `portfolio-preview-v5.html` file supplied alongside the ZIP is self-contained and has the CV embedded, so its Preview and Download CV actions also work when opened directly from Downloads.
+Keep all six website files in the same folder and open `index.html`.
+The CV preview opens a normal HTML page in the same tab, with a direct PDF download and an original PDF link. If the CV changes, regenerate `cv-preview.png` from the updated PDF.
 
 ## Publish with GitHub Pages
 1. Open the public repository `blioumis.github.io` under the `blioumis` GitHub account.
 2. Upload the contents of this folder to the repository root (not the enclosing folder).
-3. Confirm that `index.html`, `style.css`, `script.js` and `CV_English.pdf` are all at the repository root.
+3. Confirm that `index.html`, `style.css`, `script.js`, `CV_English.pdf`, `cv.html` and `cv-preview.png` are all at the repository root.
 4. Commit and push to the `main` branch.
 5. In GitHub, open **Settings → Pages**.
 6. Under **Build and deployment**, choose **Deploy from a branch**, select `main` and `/ (root)`, then save.
 
-The CV controls use an embedded PDF payload: Preview opens the PDF in a new tab, while Download saves `CV_English.pdf` directly. Keep the standalone `CV_English.pdf` in the repository root as the public CV file.
+The CV controls use ordinary links instead of Blob URLs or pop-ups. The browser may handle PDF downloads according to its own settings. Keep the standalone PDF and its matching preview image in the repository root.
 
 ## Notes
 - Contact details, education, skills, projects, seminar and language proficiency are based on the final CV supplied.

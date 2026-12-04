@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d18">
+  <title>Themistoklis Blioumis | CV</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .cv-page{width:min(900px,calc(100% - 24px));margin:0 auto;padding:24px 0 42px}
+    .cv-page-header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+    .cv-page h1{font-size:clamp(1.3rem,4vw,2rem);line-height:1.3;margin:18px 0 8px}
+    .cv-help{font-size:.9rem;color:var(--muted);margin:0 0 18px}
+    .cv-sheet{display:block;width:100%;height:auto;background:white;border-radius:4px;box-shadow:var(--shadow)}
+    .cv-page-footer{margin-top:20px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+    .cv-pdf-link{color:var(--blue-bright);text-decoration:underline;text-underline-offset:3px}
+    @media print{body{background:white}.cv-page{width:100%;padding:0}.cv-page-header,.cv-page h1,.cv-help,.cv-page-footer{display:none}.cv-sheet{box-shadow:none;border-radius:0}}
+  </style>
+</head>
+<body>
+  <main class="cv-page">
+    <div class="cv-page-header">
+      <a class="button button-outline" href="index.html">← Back to portfolio</a>
+      <a class="button button-primary" href="CV_English.pdf" download="CV_English.pdf">Download CV ↓</a>
+    </div>
+    <h1>Curriculum Vitae</h1>
+    <p class="cv-help">Pinch to zoom on mobile. You can also <a class="cv-pdf-link" href="CV_English.pdf">open the original PDF</a>.</p>
+    <img class="cv-sheet" src="cv-preview.png" width="1785" height="2310" alt="Themistoklis Blioumis – curriculum vitae. The original, selectable-text PDF is available via the link above.">
+    <div class="cv-page-footer">
+      <a class="button button-outline" href="index.html">← Back to portfolio</a>
+      <a class="cv-pdf-link" href="CV_English.pdf">Open original PDF</a>
+    </div>
+  </main>
+</body>
+</html>
